@@ -134,12 +134,13 @@ html{scroll-behavior:smooth;color-scheme:dark}@media(prefers-reduced-motion:redu
 <script>
 // ===== EDIT HERE: put your price and your store link between the quotes =====
 const PRICE = "";      // for example "$4.99" or "Rs 500"
-const BUY_LINK = "";   // for example "https://www.amazon.com/dp/..."
+const BUY_LINK = "https://example.com/buy-ebook";   // DUMMY LINK: replace with your real store link
 // ===========================================================================
 if (BUY_LINK) {
   const l = document.getElementById('buylink');
   l.href = BUY_LINK; l.hidden = false;
-  document.getElementById('price').textContent = PRICE;
+  const p = document.getElementById('price');
+  p.textContent = PRICE; p.hidden = !PRICE;
 }
 const b=document.getElementById('toggle'),m=document.getElementById('more');
 b.onclick=()=>{m.hidden=!m.hidden;b.setAttribute('aria-expanded',!m.hidden);b.textContent=m.hidden?'Keep reading':'Show less'};
